@@ -30,3 +30,5 @@ fpdf2>=2.7.9
 # --- Utilities ---
 python-dotenv>=1.0.1
 tiktoken>=0.7.0
+streamlit
+python-dotenv
